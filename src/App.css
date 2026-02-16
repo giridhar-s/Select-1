@@ -1,0 +1,75 @@
+/* App Demo Layout */
+
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8ecf7 50%, #f5f0ff 100%);
+  padding: 48px 24px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.app-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+
+.app-subtitle {
+  font-size: 15px;
+  color: #64748b;
+  margin: 0;
+}
+
+.demo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.demo-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.demo-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 6px;
+}
+
+.demo-card-desc {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0 0 18px;
+  line-height: 1.5;
+}
+
+.demo-output {
+  margin-top: 16px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  font-size: 13px;
+  display: flex;
+  gap: 6px;
+}
+
+.demo-output-label {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.demo-output-value {
+  color: #334155;
+  font-weight: 600;
+}
